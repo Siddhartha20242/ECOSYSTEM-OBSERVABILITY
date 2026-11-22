@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-22",
+  "source": "npm",
+  "data": {
+    "ajv": {
+      "downloads": 547730893,
+      "week": "2026-11-20"
+    },
+    "jsonschema": {
+      "downloads": 8585432,
+      "week": "2026-11-20"
+    },
+    "ajv-formats": {
+      "downloads": 217579102,
+      "week": "2026-11-20"
+    }
+  },
+  "error": null
+}
